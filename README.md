@@ -86,6 +86,7 @@ Currently graphic programs are missing. The focus is (currently) on libraries an
 - [UltraHDR Studio](https://enter-tainer.github.io/libultrahdr-rs/) - Encode UltraHDR JPEGs or motion photos directly in the browser (WebAssembly build of `libultrahdr-rs`).
 - [Gainmap Creator](https://gainmap-creator.monogrid.com/) - Online encoder converting `.hdr` and `.exr` files into gain maps.
 - [gainmaps.com](https://www.gainmaps.com/convert) - Browser based ISO 21496-1 / Ultra HDR JPEG converter, [open source](https://github.com/kirkstrobeck/gainmaps), also available as CLI.
+- [PureJsImage HDR Surgery](https://purejsimage.com/hdr-surgery/) - Inspect the base image and gain map in an Ultra HDR JPEG, resize both and check the re-encoded file in the browser.
 
 ### Open source image tools
 
