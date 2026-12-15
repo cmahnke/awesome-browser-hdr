@@ -76,7 +76,7 @@ Since browsers change rapidly this list might be outdated soon, the statements b
 
 ## Tools
 
-Currently graphic programs are missing. The focus is (currently) on libraries and command line tools.
+The focus is (currently) on libraries and command line tools, but graphic programs are also included.
 
 ### Browser apps
 
@@ -87,6 +87,10 @@ Currently graphic programs are missing. The focus is (currently) on libraries an
 - [Gainmap Creator](https://gainmap-creator.monogrid.com/) - Online encoder converting `.hdr` and `.exr` files into gain maps.
 - [gainmaps.com](https://www.gainmaps.com/convert) - Browser based ISO 21496-1 / Ultra HDR JPEG converter, [open source](https://github.com/kirkstrobeck/gainmaps), also available as CLI.
 - [PureJsImage HDR Surgery](https://purejsimage.com/hdr-surgery/) - Inspect the base image and gain map in an Ultra HDR JPEG, resize both and check the re-encoded file in the browser.
+
+### Desktop graphic programs
+
+- [Image Tool+](https://d1v1b.com/en/products/image-tool) - macOS app for batch converting images (HEIC, PNG, JPG, GIF, etc.) to WebP, AVIF, JPEG XL and more while preserving HDR, gain-map and wide-gamut information. All processing is done locally. ([App Store](https://apps.apple.com/app/id1524216218))
 
 ### Open source image tools
 
